@@ -454,6 +454,25 @@ DOMAIN,js.ui-portal.de
 DOMAIN,uim.tifbs.net
 
 # ================================================================
+# 十四、美区交易所
+# ================================================================
+# ---- Uphold ----
+# 核心：主站、网页钱包、API（api.uphold.com）、帮助中心、状态页、开发者文档
+DOMAIN-SUFFIX,uphold.com
+# 钱包前端用的 CDN（JS 和静态资源都从这里加载）
+DOMAIN-SUFFIX,upholdcdn.com
+# 官网内容和设计资源
+DOMAIN-SUFFIX,uphold.website
+DOMAIN-SUFFIX,uphold.design
+DOMAIN,uphold.cdn.prismic.io
+# App 跳转链接
+DOMAIN,uphold.onelink.me
+# 可选：Uphold 旗下的入金服务
+DOMAIN-SUFFIX,topperpay.com
+# 可选：风控和反欺诈服务，登录或 KYC 异常时再加
+DOMAIN-SUFFIX,oscilar.com
+
+# ================================================================
 # 说明:以下几组不在此处
 # ================================================================
 # US.yaml 曾把它们归为美国,现已各归专用组(默认候选第一位仍是美国,行为不变):

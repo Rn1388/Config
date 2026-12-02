@@ -472,6 +472,14 @@ DOMAIN-SUFFIX,topperpay.com
 # 可选：风控和反欺诈服务，登录或 KYC 异常时再加
 DOMAIN-SUFFIX,oscilar.com
 
+# Remitly 自有域名
+DOMAIN-SUFFIX,remitly.com
+DOMAIN-SUFFIX,remitly.io
+DOMAIN-SUFFIX,rewire.com
+DOMAIN-SUFFIX,remitly-3pjs.com
+DOMAIN-SUFFIX,remitly.onelink.me
+DOMAIN-KEYWORD,remitly
+
 # ================================================================
 # 说明:以下几组不在此处
 # ================================================================

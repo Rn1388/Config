@@ -429,7 +429,8 @@ DOMAIN-SUFFIX,bluevine.com
 # ================================================================
 DOMAIN-KEYWORD,claude
 DOMAIN-KEYWORD,anthropic
-DOMAIN-SUFFIX,datadoghq.com
+DOMAIN-SUFFIX,us5.datadoghq.com
+DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
 DOMAIN-SUFFIX,clau.de
 # Sift 是一家反欺诈公司
 DOMAIN-SUFFIX,siftscience.com
@@ -438,6 +439,7 @@ DOMAIN-SUFFIX,us.sentry.io
 
 # --- Anthropic 官方公布的 API 入站 IP 段 ---
 IP-CIDR,160.79.104.0/23,no-resolve
+IP-CIDR,153.61.208.0/20,no-resolve
 IP-CIDR,153.61.224.0/22,no-resolve
 IP-CIDR,2607:6bc0::/48,no-resolve
 

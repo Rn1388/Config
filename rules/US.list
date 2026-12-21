@@ -437,6 +437,14 @@ DOMAIN-SUFFIX,siftscience.com
 # Sentry，崩溃和错误上报
 DOMAIN-SUFFIX,us.sentry.io
 
+DOMAIN-SUFFIX,pickle.com
+DOMAIN-SUFFIX,picklemem.com
+DOMAIN,d3h202kifjtcwm.cloudfront.net
+DOMAIN-KEYWORD,pickle
+DOMAIN,stt-rt.soniox.com
+DOMAIN-SUFFIX,kernel.sh
+DOMAIN-SUFFIX,onkernel.com
+
 # --- Anthropic 官方公布的 API 入站 IP 段 ---
 IP-CIDR,160.79.104.0/23,no-resolve
 IP-CIDR,153.61.208.0/20,no-resolve

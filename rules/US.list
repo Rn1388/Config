@@ -451,11 +451,23 @@ DOMAIN-KEYWORD,pickle
 DOMAIN,stt-rt.soniox.com
 DOMAIN-SUFFIX,kernel.sh
 DOMAIN-SUFFIX,onkernel.com
+# 登录验证
+DOMAIN-SUFFIX,stytch.com
 
 # --- Hark Agent ---
 DOMAIN-SUFFIX,hark.com
 DOMAIN-SUFFIX,harkcard.com
 
+# ===== Cue =====
+DOMAIN-SUFFIX,cue.im
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,manuscdn.com
+DOMAIN-SUFFIX,manus.space
+DOMAIN-SUFFIX,manus.ai
+DOMAIN-SUFFIX,onmanus.ai
+DOMAIN,d1oupeiobkpcny.cloudfront.net
+DOMAIN,cue-app.go.link
+  
 # ---- mail.com(United Internet / GMX 集团旗下美国邮箱)----
 # NS 与 gmx.com / gmx.net 相同(ns-gmx.ui-dns.biz / .com);网页与 IMAP / SMTP 均在 74.208.x(IONOS 美国机房)
 # 覆盖:www / login / oauth2 / signup / password / account / navigator-lxa / support / search / dl /
